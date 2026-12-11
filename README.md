@@ -11,4 +11,4 @@ Aspiring Computer Scientist & Software Engineer studying **A-Level Pure Mathemat
 - **[PlagiarismChecker v1.0](https://github.com)** — Standalone Windows desktop tool for offline document (`.docx`, `.pptx`, `.pdf`) and source-code similarity auditing with side-by-side highlighting.
 
 #### 📫 Connect
-- **Email:** delroymhandu2@gmail.com
+- **Email:** sktrwrks@gmail.com
